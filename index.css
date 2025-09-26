@@ -1,0 +1,70 @@
+body{
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color:#F2F1DC;
+    color:#160F26;
+    border-radius: 50px ;
+}
+
+header{
+    padding: 10px;
+    text-align: center;
+    color: #160F26;
+}
+
+
+nav{
+    background-color:#e6e3c4;
+    background-image:url(../../Downloads/aaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg);
+    text-align: center;
+    padding: 10px;   
+}
+
+main{
+    padding: 20px;
+    text-align: center;
+}
+
+main img{
+    width: 30%;
+    max-width: 600px;
+    margin-top: 20px;
+}
+
+footer{
+    color:#22260f;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    background-image:url(../../Downloads/aaaaaaaaaaaaaaaaaaaaaaaaaaaa.jpg)
+}
+
+.fonte{
+  font-family: "Alan Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+
+}
+
+.cachorrinhos {
+    display: flex;
+    justify-content: center; 
+    align-items: center; 
+   
+}
+
+img {
+    display: inline-block;
+    margin-right: 40px; 
+    width: 180px;
+    height: 200px;
+}
+
+div{
+     padding: 20px;
+    text-align: center;
+    color:#160F26;
+}
